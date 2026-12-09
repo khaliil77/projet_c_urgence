@@ -1,0 +1,9 @@
+idPatient;idDossier;nom;prenom;age;motif;priorite;etat;departement;chambre
+1;1000;Ben Ali;Amine;34;Douleur thoracique;1;2;Cardio-Resp Ad;0
+2;1001;Trabelsi;Meriem;27;Fievre persistante;2;2;Gastro-Neuro Ad;0
+3;1002;Mansour;Yassine;8;Traumatisme leger;3;2;Traumato-Ortho Ped;0
+4;1003;Haddad;Salma;45;Difficulte respiratoire;1;0;Cardio-Resp Ad; -1
+5;1004;Kefi;Nour;19;Douleur abdominale;2;0;Gastro-Neuro Ad; -1
+6;1005;Jaziri;Sami;62;Chute;3;0;Traumato-Ortho Ad; -1
+7;1006;Gharbi;Lina;12;Malaise;1;0;Cardio-Resp Ped; -1
+8;1007;Saidi;Omar;51;Plaie superficielle;3;0;Viscerale Ad; -1

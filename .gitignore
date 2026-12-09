@@ -1,0 +1,13 @@
+# Executables et fichiers objets
+*.o
+*.exe
+gestion_urgences
+
+# Donnees locales generees a l'execution
+urgences.dat
+
+# Fichiers temporaires et IDE
+*.tmp
+.vscode/
+.idea/
+.DS_Store
